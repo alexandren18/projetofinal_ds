@@ -1,0 +1,11 @@
+C:\Users\gabferrcosta\Documents\NourriFast\src\NourriFast.Domain\bin\Debug\net9.0\NourriFast.Domain.deps.json
+C:\Users\gabferrcosta\Documents\NourriFast\src\NourriFast.Domain\bin\Debug\net9.0\NourriFast.Domain.dll
+C:\Users\gabferrcosta\Documents\NourriFast\src\NourriFast.Domain\bin\Debug\net9.0\NourriFast.Domain.pdb
+C:\Users\gabferrcosta\Documents\NourriFast\src\NourriFast.Domain\obj\Debug\net9.0\NourriFast.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gabferrcosta\Documents\NourriFast\src\NourriFast.Domain\obj\Debug\net9.0\NourriFast.Domain.AssemblyInfoInputs.cache
+C:\Users\gabferrcosta\Documents\NourriFast\src\NourriFast.Domain\obj\Debug\net9.0\NourriFast.Domain.AssemblyInfo.cs
+C:\Users\gabferrcosta\Documents\NourriFast\src\NourriFast.Domain\obj\Debug\net9.0\NourriFast.Domain.csproj.CoreCompileInputs.cache
+C:\Users\gabferrcosta\Documents\NourriFast\src\NourriFast.Domain\obj\Debug\net9.0\NourriFast.Domain.dll
+C:\Users\gabferrcosta\Documents\NourriFast\src\NourriFast.Domain\obj\Debug\net9.0\refint\NourriFast.Domain.dll
+C:\Users\gabferrcosta\Documents\NourriFast\src\NourriFast.Domain\obj\Debug\net9.0\NourriFast.Domain.pdb
+C:\Users\gabferrcosta\Documents\NourriFast\src\NourriFast.Domain\obj\Debug\net9.0\ref\NourriFast.Domain.dll

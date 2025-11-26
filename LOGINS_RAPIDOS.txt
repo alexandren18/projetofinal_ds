@@ -1,0 +1,40 @@
+═══════════════════════════════════════════════════════════════
+                    LOGINS RÁPIDOS - NourriFast
+═══════════════════════════════════════════════════════════════
+
+👤 GERENTE (ADMIN)
+Email: admin@nourrifast.com
+Senha: Admin@123
+
+👤 ATENDENTE
+Email: atendente@nourrifast.com
+Senha: Atendente@123
+
+👤 CLIENTE 1
+Email: joao@cliente.com
+Senha: Cliente@123
+
+👤 CLIENTE 2
+Email: ana@cliente.com
+Senha: Cliente@123
+
+═══════════════════════════════════════════════════════════════
+
+🚀 COMO USAR:
+
+1. Execute: criar-usuarios-teste.bat (Windows)
+   ou:      ./criar-usuarios-teste.sh (Linux/Mac)
+
+2. Abra: frontend/index.html
+
+3. Copie e cole as credenciais acima
+
+═══════════════════════════════════════════════════════════════
+
+📦 DADOS CRIADOS AUTOMATICAMENTE:
+
+✅ 4 Usuários (1 Gerente, 1 Atendente, 2 Clientes)
+✅ 4 Categorias (Hambúrgueres, Bebidas, Porções, Sobremesas)
+✅ 8 Produtos (X-Bacon, X-Tudo, X-Salada, Coca-Cola, etc)
+
+═══════════════════════════════════════════════════════════════

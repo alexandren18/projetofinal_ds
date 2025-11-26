@@ -1,0 +1,12 @@
+**/.git
+**/.vs
+**/.vscode
+**/bin
+**/obj
+**/*.user
+**/node_modules
+**/dist
+**/publish
+.dockerignore
+Dockerfile
+docker-compose.yml

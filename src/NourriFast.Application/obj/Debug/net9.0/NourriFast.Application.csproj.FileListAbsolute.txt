@@ -1,0 +1,15 @@
+C:\Users\gabferrcosta\Documents\NourriFast\src\NourriFast.Application\obj\Debug\net9.0\NourriFast.Application.csproj.AssemblyReference.cache
+C:\Users\gabferrcosta\Documents\NourriFast\src\NourriFast.Application\obj\Debug\net9.0\NourriFast.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gabferrcosta\Documents\NourriFast\src\NourriFast.Application\obj\Debug\net9.0\NourriFast.Application.AssemblyInfoInputs.cache
+C:\Users\gabferrcosta\Documents\NourriFast\src\NourriFast.Application\obj\Debug\net9.0\NourriFast.Application.AssemblyInfo.cs
+C:\Users\gabferrcosta\Documents\NourriFast\src\NourriFast.Application\obj\Debug\net9.0\NourriFast.Application.csproj.CoreCompileInputs.cache
+C:\Users\gabferrcosta\Documents\NourriFast\src\NourriFast.Application\bin\Debug\net9.0\NourriFast.Application.deps.json
+C:\Users\gabferrcosta\Documents\NourriFast\src\NourriFast.Application\bin\Debug\net9.0\NourriFast.Application.dll
+C:\Users\gabferrcosta\Documents\NourriFast\src\NourriFast.Application\bin\Debug\net9.0\NourriFast.Application.pdb
+C:\Users\gabferrcosta\Documents\NourriFast\src\NourriFast.Application\bin\Debug\net9.0\NourriFast.Domain.dll
+C:\Users\gabferrcosta\Documents\NourriFast\src\NourriFast.Application\bin\Debug\net9.0\NourriFast.Domain.pdb
+C:\Users\gabferrcosta\Documents\NourriFast\src\NourriFast.Application\obj\Debug\net9.0\NourriFa.5CBC1C9C.Up2Date
+C:\Users\gabferrcosta\Documents\NourriFast\src\NourriFast.Application\obj\Debug\net9.0\NourriFast.Application.dll
+C:\Users\gabferrcosta\Documents\NourriFast\src\NourriFast.Application\obj\Debug\net9.0\refint\NourriFast.Application.dll
+C:\Users\gabferrcosta\Documents\NourriFast\src\NourriFast.Application\obj\Debug\net9.0\NourriFast.Application.pdb
+C:\Users\gabferrcosta\Documents\NourriFast\src\NourriFast.Application\obj\Debug\net9.0\ref\NourriFast.Application.dll

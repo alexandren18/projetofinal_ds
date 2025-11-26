@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "i7UtjuByHLm8FRAMx1gPAz9dqseDTd/7AY6wFGITBPM=",
+  "Source": "NourriFast.API",
+  "BasePath": "_content/NourriFast.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

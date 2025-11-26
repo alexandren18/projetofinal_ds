@@ -1,0 +1,175 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>NourriFast.API</name>
+    </assembly>
+    <members>
+        <member name="M:NourriFast.API.Controllers.AuthController.Login(NourriFast.Application.DTOs.LoginDto)">
+            <summary>
+            Realiza login no sistema
+            </summary>
+            <param name="loginDto">Credenciais de acesso</param>
+            <returns>Token JWT e dados do usuário</returns>
+            <response code="200">Login realizado com sucesso</response>
+            <response code="401">Email ou senha inválidos</response>
+        </member>
+        <member name="M:NourriFast.API.Controllers.AuthController.Register(NourriFast.Application.DTOs.CreateUsuarioDto)">
+            <summary>
+            Registra um novo usuário no sistema
+            </summary>
+            <param name="createDto">Dados do usuário</param>
+            <returns>Usuário criado</returns>
+            <response code="201">Usuário criado com sucesso</response>
+            <response code="400">Dados inválidos</response>
+        </member>
+        <member name="M:NourriFast.API.Controllers.CategoriasController.GetAll">
+            <summary>
+            Obtém todas as categorias
+            </summary>
+        </member>
+        <member name="M:NourriFast.API.Controllers.CategoriasController.GetById(System.Int32)">
+            <summary>
+            Obtém categoria por ID
+            </summary>
+        </member>
+        <member name="M:NourriFast.API.Controllers.CategoriasController.GetAtivas">
+            <summary>
+            Obtém categorias ativas
+            </summary>
+        </member>
+        <member name="M:NourriFast.API.Controllers.CategoriasController.Create(NourriFast.Application.DTOs.CreateCategoriaDto)">
+            <summary>
+            Cria uma nova categoria
+            </summary>
+        </member>
+        <member name="M:NourriFast.API.Controllers.CategoriasController.Update(System.Int32,NourriFast.Application.DTOs.UpdateCategoriaDto)">
+            <summary>
+            Atualiza uma categoria
+            </summary>
+        </member>
+        <member name="M:NourriFast.API.Controllers.CategoriasController.Delete(System.Int32)">
+            <summary>
+            Deleta uma categoria
+            </summary>
+        </member>
+        <member name="M:NourriFast.API.Controllers.PedidosController.GetAll">
+            <summary>
+            Obtém todos os pedidos (Atendentes e Gerentes)
+            </summary>
+            <returns>Lista de pedidos</returns>
+        </member>
+        <member name="M:NourriFast.API.Controllers.PedidosController.GetById(System.Int32)">
+            <summary>
+            Obtém pedido por ID
+            </summary>
+            <param name="id">ID do pedido</param>
+            <returns>Dados do pedido</returns>
+        </member>
+        <member name="M:NourriFast.API.Controllers.PedidosController.GetMeusPedidos">
+            <summary>
+            Obtém pedidos do usuário logado
+            </summary>
+            <returns>Lista de pedidos do usuário</returns>
+        </member>
+        <member name="M:NourriFast.API.Controllers.PedidosController.GetByStatus(NourriFast.Domain.Enums.StatusPedido)">
+            <summary>
+            Obtém pedidos por status
+            </summary>
+            <param name="status">Status do pedido</param>
+            <returns>Lista de pedidos com o status especificado</returns>
+        </member>
+        <member name="M:NourriFast.API.Controllers.PedidosController.Create(NourriFast.Application.DTOs.CreatePedidoDto)">
+            <summary>
+            Cria um novo pedido
+            </summary>
+            <param name="createDto">Dados do pedido</param>
+            <returns>Pedido criado</returns>
+            <response code="201">Pedido criado com sucesso</response>
+            <response code="400">Dados inválidos ou cliente com pendência financeira</response>
+        </member>
+        <member name="M:NourriFast.API.Controllers.PedidosController.UpdateStatus(System.Int32,NourriFast.Application.DTOs.UpdateStatusPedidoDto)">
+            <summary>
+            Atualiza o status de um pedido
+            </summary>
+            <param name="id">ID do pedido</param>
+            <param name="updateDto">Novo status</param>
+            <returns>Pedido atualizado</returns>
+        </member>
+        <member name="M:NourriFast.API.Controllers.PedidosController.AplicarDesconto(System.Int32,NourriFast.Application.DTOs.AplicarDescontoDto)">
+            <summary>
+            Aplica desconto em um pedido (Gerentes podem aplicar qualquer desconto, Atendentes até 10%)
+            </summary>
+            <param name="id">ID do pedido</param>
+            <param name="descontoDto">Valor do desconto</param>
+            <returns>Pedido atualizado</returns>
+        </member>
+        <member name="M:NourriFast.API.Controllers.PedidosController.GetRelatorio(System.DateTime,System.DateTime)">
+            <summary>
+            Obtém relatório de vendas por período
+            </summary>
+            <param name="dataInicio">Data inicial</param>
+            <param name="dataFim">Data final</param>
+            <returns>Relatório de vendas</returns>
+        </member>
+        <member name="M:NourriFast.API.Controllers.ProdutosController.GetAll">
+            <summary>
+            Obtém todos os produtos
+            </summary>
+        </member>
+        <member name="M:NourriFast.API.Controllers.ProdutosController.GetById(System.Int32)">
+            <summary>
+            Obtém produto por ID
+            </summary>
+        </member>
+        <member name="M:NourriFast.API.Controllers.ProdutosController.GetDisponiveis">
+            <summary>
+            Obtém produtos disponíveis
+            </summary>
+        </member>
+        <member name="M:NourriFast.API.Controllers.ProdutosController.GetByCategoria(System.Int32)">
+            <summary>
+            Obtém produtos por categoria
+            </summary>
+        </member>
+        <member name="M:NourriFast.API.Controllers.ProdutosController.Create(NourriFast.Application.DTOs.CreateProdutoDto)">
+            <summary>
+            Cria um novo produto
+            </summary>
+        </member>
+        <member name="M:NourriFast.API.Controllers.ProdutosController.Update(System.Int32,NourriFast.Application.DTOs.UpdateProdutoDto)">
+            <summary>
+            Atualiza um produto
+            </summary>
+        </member>
+        <member name="M:NourriFast.API.Controllers.ProdutosController.Delete(System.Int32)">
+            <summary>
+            Deleta um produto
+            </summary>
+        </member>
+        <member name="M:NourriFast.API.Controllers.UsuariosController.GetAll">
+            <summary>
+            Obtém todos os usuários
+            </summary>
+        </member>
+        <member name="M:NourriFast.API.Controllers.UsuariosController.GetById(System.Int32)">
+            <summary>
+            Obtém usuário por ID
+            </summary>
+        </member>
+        <member name="M:NourriFast.API.Controllers.UsuariosController.GetMe">
+            <summary>
+            Obtém dados do usuário logado
+            </summary>
+        </member>
+        <member name="M:NourriFast.API.Controllers.UsuariosController.Update(System.Int32,NourriFast.Application.DTOs.UpdateUsuarioDto)">
+            <summary>
+            Atualiza usuário
+            </summary>
+        </member>
+        <member name="M:NourriFast.API.Controllers.UsuariosController.Delete(System.Int32)">
+            <summary>
+            Deleta usuário
+            </summary>
+        </member>
+    </members>
+</doc>
