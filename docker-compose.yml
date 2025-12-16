@@ -15,6 +15,12 @@ services:
     networks:
       - nourrifast-network
     restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "timeout 1 bash -c '</dev/tcp/localhost/1433' || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
 
   api:
     build:
@@ -28,7 +34,8 @@ services:
       - "5000:8080"
       - "5001:8081"
     depends_on:
-      - sqlserver
+      sqlserver:
+        condition: service_healthy
     networks:
       - nourrifast-network
     restart: unless-stopped

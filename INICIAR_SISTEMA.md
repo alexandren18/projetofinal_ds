@@ -27,7 +27,7 @@ Ambos os containers devem estar "Up":
 
 ### 2️⃣ Acessar Swagger UI
 
-Abra no navegador: **http://localhost:5000**
+Abra no navegador: **c**
 
 Aqui você pode:
 - Testar todos os endpoints da API
